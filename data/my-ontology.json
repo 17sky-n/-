@@ -1,0 +1,263 @@
+{
+  "concepts": {
+    "gantan": {
+      "label": "元日",
+      "description": "1月1日・新年を祝う日",
+      "category": "national",
+      "season": "winter",
+      "relatedConcepts": [
+        "seijin-no-hi"
+      ],
+      "themes": [
+        "新年",
+        "家族",
+        "伝統",
+        "祝賀"
+      ]
+    },
+    "seijin-no-hi": {
+      "label": "成人の日",
+      "description": "1月第2月曜日・成人を祝う日",
+      "category": "national",
+      "season": "winter",
+      "relatedConcepts": [
+        "gantan"
+      ],
+      "themes": [
+        "成長",
+        "人生の節目",
+        "大人"
+      ]
+    },
+    "kenkoku": {
+      "label": "建国記念の日",
+      "description": "2月11日・建国をしのぶ日",
+      "category": "national",
+      "season": "winter",
+      "relatedConcepts": [
+        "tennou-tanjoubi",
+        "bunka-no-hi"
+      ],
+      "themes": [
+        "歴史",
+        "日本の成り立ち"
+      ]
+    },
+    "tennou-tanjoubi": {
+      "label": "天皇誕生日",
+      "description": "2月23日・天皇の誕生日を祝う",
+      "category": "national",
+      "season": "winter",
+      "relatedConcepts": [
+        "kenkoku",
+        "bunka-no-hi"
+      ],
+      "themes": [
+        "皇室",
+        "祝賀"
+      ]
+    },
+    "shunbun": {
+      "label": "春分の日",
+      "description": "3月20日頃・自然をたたえる",
+      "category": "nature",
+      "season": "spring",
+      "relatedConcepts": [
+        "shubun",
+        "ohigan"
+      ],
+      "themes": [
+        "自然",
+        "お彼岸"
+      ]
+    },
+    "showa-no-hi": {
+      "label": "昭和の日",
+      "description": "4月29日・昭和時代を振り返る日",
+      "category": "national",
+      "season": "spring",
+      "relatedConcepts": [
+        "kenpou-kinenbi"
+      ],
+      "themes": [
+        "歴史",
+        "昭和"
+      ]
+    },
+    "kenpou-kinenbi": {
+      "label": "憲法記念日",
+      "description": "5月3日・日本国憲法の施行を記念する日",
+      "category": "national",
+      "season": "spring",
+      "relatedConcepts": [
+        "midori-no-hi",
+        "kodomo-no-hi"
+      ],
+      "themes": [
+        "法",
+        "民主主義"
+      ]
+    },
+    "midori-no-hi": {
+      "label": "みどりの日",
+      "description": "5月4日・自然に親しむ日",
+      "category": "nature",
+      "season": "spring",
+      "relatedConcepts": [
+        "kenpou-kinenbi",
+        "kodomo-no-hi"
+      ],
+      "themes": [
+        "自然",
+        "環境"
+      ]
+    },
+    "kodomo-no-hi": {
+      "label": "こどもの日",
+      "description": "5月5日・子どもの成長を祝う日",
+      "category": "family",
+      "season": "spring",
+      "relatedConcepts": [
+        "midori-no-hi"
+      ],
+      "themes": [
+        "子ども",
+        "家族"
+      ]
+    },
+    "umi-no-hi": {
+      "label": "海の日",
+      "description": "7月第3月曜日・海の恩恵に感謝する日",
+      "category": "nature",
+      "season": "summer",
+      "relatedConcepts": [
+        "yama-no-hi"
+      ],
+      "themes": [
+        "自然",
+        "海"
+      ]
+    },
+    "yama-no-hi": {
+      "label": "山の日",
+      "description": "8月11日・山に親しむ日",
+      "category": "nature",
+      "season": "summer",
+      "relatedConcepts": [
+        "umi-no-hi"
+      ],
+      "themes": [
+        "自然",
+        "登山"
+      ]
+    },
+    "keirou-no-hi": {
+      "label": "敬老の日",
+      "description": "9月第3月曜日・高齢者を敬う日",
+      "category": "family",
+      "season": "autumn",
+      "relatedConcepts": [
+        "shubun"
+      ],
+      "themes": [
+        "高齢者",
+        "感謝"
+      ]
+    },
+    "shubun": {
+      "label": "秋分の日",
+      "description": "9月23日頃・祖先をうやまう",
+      "category": "nature",
+      "season": "autumn",
+      "relatedConcepts": [
+        "shunbun",
+        "ohigan"
+      ],
+      "themes": [
+        "自然",
+        "お彼岸"
+      ]
+    },
+    "sports-no-hi": {
+      "label": "スポーツの日",
+      "description": "10月第2月曜日・スポーツを楽しむ日",
+      "category": "health",
+      "season": "autumn",
+      "relatedConcepts": [],
+      "themes": [
+        "健康",
+        "運動"
+      ]
+    },
+    "bunka-no-hi": {
+      "label": "文化の日",
+      "description": "11月3日・文化を尊ぶ日",
+      "category": "culture",
+      "season": "autumn",
+      "relatedConcepts": [
+        "kenkoku",
+        "tennou-tanjoubi"
+      ],
+      "themes": [
+        "文化",
+        "芸術"
+      ]
+    },
+    "kinrou-kansha-no-hi": {
+      "label": "勤労感謝の日",
+      "description": "11月23日・勤労を尊び感謝する日",
+      "category": "labor",
+      "season": "autumn",
+      "relatedConcepts": [],
+      "themes": [
+        "労働",
+        "感謝"
+      ]
+    },
+    "ohigan": {
+      "label": "お彼岸",
+      "description": "春分・秋分を中心とした7日間",
+      "category": "tradition",
+      "relatedConcepts": [
+        "shunbun",
+        "shubun"
+      ],
+      "themes": [
+        "仏教",
+        "祖先"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "from": "kenkoku",
+      "to": "tennou-tanjoubi",
+      "type": "関連",
+      "strength": 0.8
+    },
+    {
+      "from": "kenkoku",
+      "to": "bunka-no-hi",
+      "type": "文化的関連",
+      "strength": 0.6
+    },
+    {
+      "from": "shunbun",
+      "to": "shubun",
+      "type": "季節的関連",
+      "strength": 0.9
+    },
+    {
+      "from": "shunbun",
+      "to": "ohigan",
+      "type": "宗教的関連",
+      "strength": 0.7
+    },
+    {
+      "from": "shubun",
+      "to": "ohigan",
+      "type": "宗教的関連",
+      "strength": 0.7
+    }
+  ]
+}

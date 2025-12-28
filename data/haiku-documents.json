@@ -1,0 +1,74 @@
+{
+  "documents": [
+    {
+      "id": "haiku001",
+      "author": "小野小町",
+      "content": "花の色はうつりにけりないたづらに我が身世にふるながめせしまに",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku002",
+      "author": "元良親王",
+      "content": "わびぬれば今はた同じ難波なるみをつくしてもあはむとぞ思ふ",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku003",
+      "author": "権中納言敦忠",
+      "content": "逢ひ見ての後の心にくらぶれば昔はものを思はざりけり",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku004",
+      "author": "儀同三司母",
+      "content": "忘れじの行く末まではかたければ今日をかぎりの命ともがな",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku005",
+      "author": "順徳院",
+      "content": "ももしきや古き軒端のしのぶにもなほあまりある昔なりけり",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku006",
+      "author": "崇徳院",
+      "content": "瀬をはやみ岩にせかるる滝川のわれても末に逢はむとぞ思ふ",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku007",
+      "author": "藤原道綱の母",
+      "content": "嘆きつつひとり寝る夜の明くる間はいかに久しきものとかは知る",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku008",
+      "author": "和泉式部",
+      "content": "あらざらむこの世のほかの思ひ出に今ひとたびのあふこともがな",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku009",
+      "author": "在原業平",
+      "content": "ちはやぶる神代もきかず竜田川からくれなゐに水くくるとは",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    },
+    {
+      "id": "haiku010",
+      "author": "藤原定家",
+      "content": "来ぬ人をまつほの浦の夕なぎに焼くや藻塩の身もこがれつつ",
+      "subject": "NationalLanguage",
+      "level": "easy"
+    }
+  ]
+}

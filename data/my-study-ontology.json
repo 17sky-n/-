@@ -1,0 +1,222 @@
+{
+  "concepts": {
+    "basic-rules": {
+      "label": "基本ルール",
+      "level": "beginner",
+      "subConcepts": [
+        "dribble",
+        "three-steps",
+        "goal-area"
+      ],
+      "prerequisites": [],
+      "relatedConcepts": [
+        "fouls",
+        "offense"
+      ],
+      "synonyms": [
+        "ルール",
+        "基礎ルール"
+      ],
+      "description": "ハンドボールでプレーするための基本的な決まりごと",
+      "explanations": {
+        "beginner": "ハンドボールは『3歩まで』『ドリブルOK』『ゴールエリアに入ってはダメ』などの基本ルールがあります。",
+        "intermediate": "攻撃・守備を公平に行うためのルール体系で、ボール保持の規定や身体接触の制限が含まれます。",
+        "advanced": "国際ハンドボール連盟(IHF)の競技規則に基づき、プレーの意図・危険性・優位性の観点から細分化されたルール群です。"
+      },
+      "misconceptions": [
+        {
+          "wrong": "3歩歩いたら必ず反則になる",
+          "correct": "正しくは『3歩までOK、4歩目でトラベリング』です。",
+          "hint": "キャッチした時点が『0歩』なので注意。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rule-ex1",
+          "question": "ハンドボールで4歩歩いた場合の反則名は？",
+          "type": "short-answer",
+          "answer": "トラベリング",
+          "hints": [
+            "3歩までは許される",
+            "4歩で反則になる"
+          ]
+        }
+      ]
+    },
+    "dribble": {
+      "label": "ドリブル",
+      "level": "beginner",
+      "subConcepts": [
+        "double-dribble"
+      ],
+      "prerequisites": [],
+      "relatedConcepts": [
+        "ball-handling",
+        "offense"
+      ],
+      "synonyms": [
+        "つき",
+        "ドリブル技術"
+      ],
+      "description": "ボールを床に弾ませて移動する技術",
+      "explanations": {
+        "beginner": "バスケと同じようにボールをつきながら移動できます。",
+        "intermediate": "両手で持ってから再度ドリブルすると『ダブルドリブル』になります。",
+        "advanced": "ステップと連携することで守備をずらし、攻撃のリズムを作る高度な技術要素です。"
+      },
+      "misconceptions": [
+        {
+          "wrong": "ドリブルはずっとしてもよい",
+          "correct": "ドリブル後にボールを保持した状態で3秒以上止まると不利になります。",
+          "hint": "味方にパスするかステップで突破しよう。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "dribble-ex1",
+          "question": "両手でボールを持ち直した後、再度ドリブルすると何反則？",
+          "type": "short-answer",
+          "answer": "ダブルドリブル",
+          "hints": [
+            "一度つかんだらドリブルは再開できません"
+          ]
+        }
+      ]
+    },
+    "three-steps": {
+      "label": "3歩ルール",
+      "level": "beginner",
+      "subConcepts": [],
+      "prerequisites": [
+        "basic-rules"
+      ],
+      "relatedConcepts": [
+        "dribble",
+        "shoot"
+      ],
+      "synonyms": [
+        "ステップ",
+        "スリーステップ"
+      ],
+      "description": "ボールを持ったまま移動できる歩数の規定",
+      "explanations": {
+        "beginner": "3歩までは自由に歩けます。",
+        "intermediate": "ステップとジャンプを組み合わせてシュートへ移行する重要な技術です。",
+        "advanced": "ディフェンスの重心を崩すためのフェイント・ステップワークとして戦術的利用が可能です。"
+      },
+      "misconceptions": [
+        {
+          "wrong": "キャッチした瞬間を1歩と数える",
+          "correct": "キャッチ時は0歩、そこから1・2・3歩と数えます。",
+          "hint": "審判は足の接地でカウントします。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "three-ex1",
+          "question": "キャッチの瞬間は何歩としてカウントされる？",
+          "type": "short-answer",
+          "answer": "0歩",
+          "hints": [
+            "キャッチは歩数に含まれません"
+          ]
+        }
+      ]
+    },
+    "goal-area": {
+      "label": "ゴールエリア",
+      "level": "beginner",
+      "subConcepts": [],
+      "prerequisites": [],
+      "relatedConcepts": [
+        "shoot",
+        "goalkeeper"
+      ],
+      "synonyms": [
+        "6mライン",
+        "エリア内"
+      ],
+      "description": "フィールドプレイヤーが入ってはいけないエリア",
+      "explanations": {
+        "beginner": "攻撃側は6mライン内には入れません。",
+        "intermediate": "エリア侵入は得点無効・攻撃権喪失の対象となります。",
+        "advanced": "シュート時の『空中でライン跨ぎ』は合法で、着地位置で判定されます。"
+      },
+      "misconceptions": [
+        {
+          "wrong": "シュート時にラインを踏んではいけない",
+          "correct": "空中で跨ぐのはOK。問題は『着地』です。",
+          "hint": "着地地点を見ましょう。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "goal-ex1",
+          "question": "シュート後の着地がエリア内だった場合、ゴールは？",
+          "type": "multiple-choice",
+          "options": [
+            "有効",
+            "無効",
+            "相手の7mスロー"
+          ],
+          "answer": 1,
+          "hints": [
+            "着地が重要です"
+          ]
+        }
+      ]
+    }
+  },
+  "relations": [
+    {
+      "from": "dribble",
+      "to": "three-steps",
+      "type": "related",
+      "strength": 0.8
+    },
+    {
+      "from": "three-steps",
+      "to": "shoot",
+      "type": "prerequisite",
+      "strength": 0.9
+    },
+    {
+      "from": "basic-rules",
+      "to": "goal-area",
+      "type": "prerequisite",
+      "strength": 0.7
+    },
+    {
+      "from": "dribble",
+      "to": "offense",
+      "type": "related",
+      "strength": 0.8
+    }
+  ],
+  "learnerLevels": {
+    "beginner": {
+      "description": "ハンドボール初心者",
+      "characteristics": [
+        "基礎ルールを知りたい",
+        "例示されると理解しやすい",
+        "情報量が多いと混乱しやすい"
+      ]
+    },
+    "intermediate": {
+      "description": "基本技術を身につけた選手",
+      "characteristics": [
+        "戦術理解が可能",
+        "反則の判断基準を知りたい",
+        "複数の概念を関連付けられる"
+      ]
+    },
+    "advanced": {
+      "description": "高度な戦術・技術を扱う選手",
+      "characteristics": [
+        "理論的背景に興味",
+        "状況判断の改善を目指す",
+        "最適化された動作・戦術を求める"
+      ]
+    }
+  }
+}

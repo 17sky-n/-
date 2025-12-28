@@ -1,0 +1,46 @@
+{
+  "documents": [
+    {
+      "id": "prog001",
+      "title": "プログラミング基礎",
+      "content": "プログラミングとは、コンピュータに指示を与えてタスクを実行させることです。基本的な構文や制御フローを学ぶことが重要です。",
+      "subject": "programming",
+      "level": "beginner"
+    },
+    {
+      "id": "var001",
+      "title": "変数の概念",
+      "content": "変数は、データを格納するための名前付きの場所です。値を代入したり、参照したり、変更したりできます。",
+      "subject": "programming",
+      "level": "beginner"
+    },
+    {
+      "id": "func001",
+      "title": "関数の使い方",
+      "content": "関数は、特定の処理を一塊にして再利用可能にするツールです。パラメータと戻り値を使って柔軟に設計できます。",
+      "subject": "programming",
+      "level": "intermediate"
+    },
+    {
+      "id": "loop001",
+      "title": "ループ処理",
+      "content": "ループとは、同じ処理を繰り返し実行することです。forループやwhileループなど、複数の種類があります。",
+      "subject": "programming",
+      "level": "intermediate"
+    },
+    {
+      "id": "class001",
+      "title": "オブジェクト指向プログラミング",
+      "content": "クラスを使うことで、データと処理をまとめられます。継承やカプセル化などの概念により、大規模なプログラム開発が効率化されます。",
+      "subject": "programming",
+      "level": "advanced"
+    },
+    {
+      "id": "custom001",
+      "title": "数学",
+      "content": "数学とは、中学校以降で学ぶ教科の1つです。解析学や、幾何学、統計学などそれまでに習ったことを生かしてより発展した学問となります。",
+      "subject": "programming",
+      "level": "advanced"
+    }
+  ]
+}

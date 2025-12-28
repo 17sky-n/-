@@ -1,0 +1,37 @@
+{
+  "documents": [
+    {
+      "id": "holiday001",
+      "title": "建国記念の日",
+      "content": "2月11日。日本書紀で神武天皇が即位したとされる日（紀元前660年）。1966年に制定。建国をしのび、国を愛する心を養う日とされる。",
+      "category": "national_holiday",
+      "date": "2月11日",
+      "origin": "神武天皇即位",
+      "established": 1966,
+      "relatedHolidays": [
+        "天皇誕生日",
+        "文化の日"
+      ],
+      "activities": [
+        "歴史スポット巡り",
+        "日本史の映画鑑賞"
+      ]
+    },
+    {
+      "id": "holiday002",
+      "title": "春分の日",
+      "content": "3月20日頃（年により変動）。自然をたたえ、生物をいつくしむ日。昼と夜の長さがほぼ等しくなる。お彼岸の中日でもある。",
+      "category": "national_holiday",
+      "date": "3月20日頃",
+      "origin": "二十四節気",
+      "relatedHolidays": [
+        "秋分の日"
+      ],
+      "activities": [
+        "お墓参り",
+        "ぼたもち作り",
+        "自然観察"
+      ]
+    }
+  ]
+}
